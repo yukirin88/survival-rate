@@ -1,0 +1,32 @@
+# 仮想環境
+venv/
+env/
+ENV/
+.venv/
+
+# Pythonファイル
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Flask関連
+instance/
+.webassets-cache
+
+# IDE関連
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS関連
+.DS_Store
+Thumbs.db
+
+# ログファイル
+*.log
+
+# 一時ファイル
+*.tmp
+*.temp
